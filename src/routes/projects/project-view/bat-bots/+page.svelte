@@ -1,35 +1,20 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-
-	export let data: PageData;
-
-	const gameTags = ['Arcade', 'Retro Shooter', 'Couch Co-op'];
-	const workTags = ['Web Dev', 'Unity C#', 'Art'];
+	import ProjectHeader from '$lib/components/ProjectHeader.svelte';
 </script>
 
-<svelte:head>
-	<title>Lucas C. | Bat Bots</title>
-</svelte:head>
-
-<div class="mb-12">
-	<h1 class="text-center text-6xl h1 font-bold mb-4">Bat Bots</h1>
-	<ul class="flex flex-wrap gap-2 p-0 justify-center m-0">
-		{#each gameTags as tag}
-			<li class="badge variant-filled-primary">{tag}</li>
-		{/each}
-	</ul>
-	<ul class="flex flex-wrap gap-2 p-0 justify-center m-0">
-		{#each workTags as tag}
-			<li class="badge variant-filled-secondary">{tag}</li>
-		{/each}
-	</ul>
-</div>
+<ProjectHeader
+	name="Bat Bots"
+	description="My work on Bat Bots, a free retro-inspired arcade shooter on Steam from Yesteryear Games, the indie studio I co-founded."
+	image="/cardImages/bat-bots.png"
+	gameTags={['Arcade', 'Retro Shooter', 'Couch Co-op']}
+	workTags={['Web Dev', 'Unity C#', 'Art']}
+/>
 
 <div class="card variant-filled-primary overflow-hidden">
 	<iframe
 		class="w-full aspect-video"
 		src="https://www.youtube.com/embed/cDKbxhRROxo?si=ZnenMOA0XoSAhoPY"
-		title="YouTube video player"
+		title="Bat Bots trailer"
 		frameborder="0"
 		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 		referrerpolicy="strict-origin-when-cross-origin"
@@ -65,9 +50,9 @@
 
 <a
 	href="https://linktr.ee/batbotsofficial"
-	class="btn variant-filled-primary w-full"
+	class="btn variant-filled-primary w-full not-prose"
 	target="_blank"
 >
-	<span><i class="fa-solid fa-link"></i></span>
+	<span><i class="fa-solid fa-link" aria-hidden="true"></i></span>
 	<span>BatBots' Linktree</span>
 </a>

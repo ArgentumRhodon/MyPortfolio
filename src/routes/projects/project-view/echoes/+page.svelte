@@ -1,33 +1,23 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-
-	export let data: PageData;
-
-	const gameTags = ['Community', 'Reflection', 'Connection'];
-	const workTags = ['Web Dev', 'Svelte', 'JavaScript', 'Vertically Integrated Project'];
+	import ProjectHeader from '$lib/components/ProjectHeader.svelte';
 </script>
 
-<svelte:head>
-	<title>Lucas C. | echoes</title>
-</svelte:head>
-
-<div class="mb-12">
-	<h1 class="text-center text-6xl h1 font-bold mb-4"><i>echoes</i></h1>
-	<ul class="flex flex-wrap gap-2 p-0 justify-center m-0">
-		{#each gameTags as tag}
-			<li class="badge variant-filled-primary">{tag}</li>
-		{/each}
-	</ul>
-	<ul class="flex flex-wrap gap-2 p-0 justify-center m-0">
-		{#each workTags as tag}
-			<li class="badge variant-filled-secondary">{tag}</li>
-		{/each}
-	</ul>
-</div>
+<ProjectHeader
+	name="echoes"
+	description="How I led a small team building the website for echoes, a student-run project at RIT, with Svelte and TailwindCSS."
+	image="/screenshots/echoes.webp"
+	gameTags={['Community', 'Reflection', 'Connection']}
+	workTags={['Web Dev', 'Svelte', 'JavaScript', 'Vertically Integrated Project']}
+>
+	<i>echoes</i>
+</ProjectHeader>
 
 <div class="card variant-filled-primary overflow-hidden">
 	<figure class="w-full aspect-video m-0">
-		<img src="/screenshots/echoes.webp" alt="" />
+		<img
+			src="/screenshots/echoes.webp"
+			alt="The echoes logo beside a row of overlapping face outlines"
+		/>
 	</figure>
 	<p class="m-0 p-4 text-lg">
 		<i>echoes</i> is a credit-bearing student-led, student-run project at Rochester Institute of Technology
@@ -61,7 +51,11 @@
 	</li>
 </ul>
 
-<a href="https://www.echoes-vip.org/" class="btn variant-filled-primary w-full" target="_blank">
-	<span><i class="fa-solid fa-link"></i></span>
+<a
+	href="https://www.echoes-vip.org/"
+	class="btn variant-filled-primary w-full not-prose"
+	target="_blank"
+>
+	<span><i class="fa-solid fa-link" aria-hidden="true"></i></span>
 	<span>The <i>echoes</i> Website</span>
 </a>

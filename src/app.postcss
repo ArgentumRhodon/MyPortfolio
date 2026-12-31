@@ -2,3 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 @tailwind variants;
+
+/* Seafoam only has a gradient. Where fixed backgrounds are unsupported (iOS Safari) it ends partway
+   down the page, leaving light text on white, so continue it with its bottom color. */
+.dark body[data-theme='seafoam'] {
+	background-color: rgb(33 50 83);
+}
