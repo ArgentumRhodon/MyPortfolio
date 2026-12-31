@@ -16,7 +16,7 @@
 		href="/projects/project-view/heavens-ascent"
 		src="/cardImages/heavens-ascent.webp"
 		gameTags={['Roguelite', 'Shooter', 'In Development']}
-	    workTags={['Unity C#', 'DOTS / ECS', 'Tools', 'React', 'TypeScript']}
+		workTags={['Unity C#', 'DOTS / ECS', 'Tools', 'React', 'TypeScript']}
 	/>
 	<ProjectCard
 		name="UE Horde"

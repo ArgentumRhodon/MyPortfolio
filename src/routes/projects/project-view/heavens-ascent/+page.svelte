@@ -4,7 +4,7 @@
 
 <ProjectHeader
 	name="Heaven's Ascent"
-	description="My work as a gameplay programmer on Heaven's Ascent: a 10,000-enemy horde system, a visual scripting tool, and a telemetry dashboard."
+	description="My work as a game developer on Heaven's Ascent: a 10,000-enemy horde system, a visual scripting tool, and a telemetry dashboard."
 	image="/screenshots/heavens-ascent.webp"
 	gameTags={['Roguelite', 'Shooter', 'In Development']}
 	workTags={['Unity C#', 'DOTS / ECS', 'Tools', 'React', 'TypeScript']}

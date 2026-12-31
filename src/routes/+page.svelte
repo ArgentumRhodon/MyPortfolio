@@ -12,8 +12,9 @@
 	<div class="max-w-2xl space-y-8">
 		<h1 class="h1 text-7xl">Hi, I'm Lucas.</h1>
 		<p class="text-2xl opacity-75">
-			I'm a software engineer working in games and on the web. Right now, I'm a gameplay programmer
-			on <a href="/projects/project-view/heavens-ascent" class="italic underline">Heaven's Ascent</a
+			I'm a software engineer working in games and on the web. Right now, I'm a game developer on <a
+				href="/projects/project-view/heavens-ascent"
+				class="italic underline">Heaven's Ascent</a
 			>.
 		</p>
 		<a href="/resume.pdf" download="Corey_L_Resume.pdf" class="btn variant-filled-primary">
@@ -80,7 +81,7 @@
 					<a href="/projects/project-view/heavens-ascent" class="italic underline"
 						>Heaven's Ascent</a
 					>
-					as a contract gameplay programmer.
+					as a contract game developer.
 				</p>
 
 				<p>

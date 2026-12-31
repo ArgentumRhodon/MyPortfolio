@@ -36,8 +36,8 @@
 <p>
 	Back then, I didn't see the point of user accounts and a database when I could just parse a
 	When2Meet page with RegEx. But, as the echoes project continued to grow long past my involvement,
-    it became clear ThenToMeet 1.0 needed some proper revitalization. So, I rebuilt ThenToMeet to stand on its own, and
-	the original class still uses it semester to semester.
+	it became clear ThenToMeet 1.0 needed some proper revitalization. So, I rebuilt ThenToMeet to
+	stand on its own, and the original class still uses it semester to semester.
 </p>
 <p>Highlights of the rebuild:</p>
 <ul>
