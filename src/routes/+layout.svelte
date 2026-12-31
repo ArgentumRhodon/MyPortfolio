@@ -25,7 +25,7 @@
 	class="mx-auto max-w-[80rem] hidden md:block"
 >
 	<svelte:fragment slot="lead">
-		<a href="/" class="btn p-0">
+		<a href="/" class="btn p-0" aria-label="Home">
 			<Avatar
 				width="w-12"
 				src="/favicon.png"
@@ -39,6 +39,7 @@
 			href="/"
 			class="btn btn-sm variant-outline-primary"
 			class:variant-filled-primary={routeId === '/'}
+			aria-current={routeId === '/' ? 'page' : undefined}
 		>
 			Home
 		</a>
@@ -46,6 +47,7 @@
 			href="/projects"
 			class="btn btn-sm variant-outline-primary"
 			class:variant-filled-primary={routeId?.startsWith('/projects')}
+			aria-current={routeId === '/projects' ? 'page' : undefined}
 		>
 			Projects
 		</a>
@@ -61,13 +63,19 @@
 	class="mx-auto max-w-[80rem] md:hidden"
 >
 	<nav>
-		<a href="/" class="btn variant-outline-primary" class:variant-filled-primary={routeId === '/'}>
+		<a
+			href="/"
+			class="btn variant-outline-primary"
+			class:variant-filled-primary={routeId === '/'}
+			aria-current={routeId === '/' ? 'page' : undefined}
+		>
 			Home
 		</a>
 		<a
 			href="/projects"
 			class="btn variant-outline-primary"
 			class:variant-filled-primary={routeId?.startsWith('/projects')}
+			aria-current={routeId === '/projects' ? 'page' : undefined}
 		>
 			Projects
 		</a>
@@ -84,7 +92,7 @@
 <footer class="flex flex-col items-center p-8 pt-0 space-y-8">
 	<div class="logo-cloud grid-cols-1 md:!grid-cols-3 gap-1 max-w-[80rem] w-full md:w-auto">
 		<a class="logo-item p-4" href="https://github.com/ArgentumRhodon" target="_blank">
-			<i class="fa-brands fa-github fa-xl"></i>
+			<i class="fa-brands fa-github fa-xl" aria-hidden="true"></i>
 			<span>GitHub</span>
 		</a>
 		<a
@@ -92,11 +100,11 @@
 			href="https://www.linkedin.com/in/lucas-corey-4a171421b/"
 			target="_blank"
 		>
-			<i class="fa-brands fa-linkedin fa-xl"></i>
+			<i class="fa-brands fa-linkedin fa-xl" aria-hidden="true"></i>
 			<span>LinkedIn</span>
 		</a>
-		<a class="logo-item p-4" href="mailto:rit.lucascorey@gmail.com" target="_blank">
-			<i class="fa-solid fa-envelope fa-xl"></i>
+		<a class="logo-item p-4" href="mailto:rit.lucascorey@gmail.com">
+			<i class="fa-solid fa-envelope fa-xl" aria-hidden="true"></i>
 			<span>Email</span>
 		</a>
 	</div>
@@ -105,6 +113,7 @@
 			href="/"
 			class="btn btn-sm variant-outline-primary"
 			class:variant-filled-primary={routeId === '/'}
+			aria-current={routeId === '/' ? 'page' : undefined}
 		>
 			Home
 		</a>
@@ -112,11 +121,12 @@
 			href="/projects"
 			class="btn btn-sm variant-outline-primary"
 			class:variant-filled-primary={routeId?.startsWith('/projects')}
+			aria-current={routeId === '/projects' ? 'page' : undefined}
 		>
 			Projects
 		</a>
 	</nav>
 	<span class="text-sm opacity-75 text-primary-900-50-token">
-		© Copyright 2025. All rights reserved.
+		© Copyright {new Date().getFullYear()}. All rights reserved.
 	</span>
 </footer>

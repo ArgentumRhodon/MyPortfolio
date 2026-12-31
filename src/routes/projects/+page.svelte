@@ -1,14 +1,23 @@
 <script lang="ts">
 	import ProjectCard from '$lib/components/ProjectCard.svelte';
+	import Seo from '$lib/components/Seo.svelte';
 </script>
 
-<svelte:head>
-	<title>Lucas C. | Projects</title>
-</svelte:head>
+<Seo
+	title="Projects"
+	description="Games, web apps, and tools by Lucas Corey, including Heaven's Ascent, Unreal Engine's Horde dashboard, and ThenToMeet."
+/>
 
 <h1 class="text-center text-6xl h1 font-bold mb-12">My Work</h1>
 
-<div class="grid md:grid-cols-3 place-items-center justify-center gap-8">
+<div class="grid sm:grid-cols-2 md:grid-cols-3 justify-items-center gap-8">
+	<ProjectCard
+		name="Heaven's Ascent"
+		href="/projects/project-view/heavens-ascent"
+		src="/cardImages/heavens-ascent.webp"
+		gameTags={['Roguelite', 'Shooter', 'In Development']}
+	    workTags={['Unity C#', 'DOTS / ECS', 'Tools', 'React', 'TypeScript']}
+	/>
 	<ProjectCard
 		name="UE Horde"
 		href="/projects/project-view/horde"
@@ -16,14 +25,14 @@
 		gameTags={['Unreal Engine', 'CI/CD', 'DevOps']}
 		workTags={['Web Dev', 'React', 'TypeScript', 'ASP.NET Core', 'C#']}
 	/>
-    <ProjectCard
+	<ProjectCard
 		name="ThenToMeet"
 		href="/projects/project-view/then-to-meet"
 		src="/cardImages/then-to-meet.png"
-		gameTags={['Time Management', 'When2meet Tool']}
-		workTags={['Web Dev', 'Svelte', 'TypeScript', 'Full Stack']}
+		gameTags={['Scheduling', 'Time Management']}
+		workTags={['Web Dev', 'Svelte', 'TypeScript', 'Firebase', 'Full Stack']}
 	/>
-    <ProjectCard
+	<ProjectCard
 		name="Bat Bots"
 		href="/projects/project-view/bat-bots"
 		src="/cardImages/bat-bots.png"
@@ -37,11 +46,11 @@
 		gameTags={['Community', 'Reflection', 'Connection']}
 		workTags={['Web Dev', 'Svelte', 'JavaScript', 'VIP']}
 	/>
-    <ProjectCard
+	<ProjectCard
 		name="Grim's Coffin"
 		href="/projects/project-view/grims-coffin"
 		src="/cardImages/grims-coffin.webp"
-		gameTags={["Metroidvania", "Themes of Grief"]}
-		workTags={["Unity C#", "Game Dev", "Pixel Art", "Tech Art"]}
+		gameTags={['Metroidvania', 'Themes of Grief']}
+		workTags={['Unity C#', 'Game Dev', 'Pixel Art', 'Tech Art']}
 	/>
 </div>
